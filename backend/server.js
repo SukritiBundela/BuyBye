@@ -24,7 +24,7 @@ const PORT = process.env.PORT || 3000;
 connectDB();
 
 app.get("/", (req, res) => {
-    res.send("Welcome to rabbit api");
+    res.send("Welcome to BuyBye api");
 });
 
 //api routes
